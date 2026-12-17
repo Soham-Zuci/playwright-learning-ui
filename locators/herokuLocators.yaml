@@ -1,0 +1,23 @@
+
+login:
+  username: "#username"
+  password: "#password"
+  loginButton: "button[type='submit']"
+  flashMessage: "#flash"
+  secureAreaHeading: "h2"
+  logoutButton: "a[href='/logout']"
+
+checkboxes:
+  items: "input[type='checkbox']" 
+
+
+dropdown:
+  select: "#dropdown"
+
+
+alerts:
+  buttons: "ul li button"
+  resultMessage: "#result"
+
+fileDownload:
+  downloadLinks: "#content a"

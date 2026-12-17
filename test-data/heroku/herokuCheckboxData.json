@@ -1,0 +1,12 @@
+[
+  {
+    "checkboxIndex": 0,
+    "action": "check",
+    "expectedChecked": true
+  },
+  {
+    "checkboxIndex": 1,
+    "action": "uncheck",
+    "expectedChecked": false
+  }
+]

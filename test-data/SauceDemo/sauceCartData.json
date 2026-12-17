@@ -1,0 +1,15 @@
+{
+  "singleProduct": {
+    "name": "Sauce Labs Backpack",
+    "expectedCartCount": 1
+  },
+  "multipleProducts": [
+    {
+      "name": "Sauce Labs Backpack"
+    },
+    {
+      "name": "Sauce Labs Bike Light"
+    }
+  ],
+  "expectedMultipleProductCount": 2
+}

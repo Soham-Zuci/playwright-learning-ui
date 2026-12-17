@@ -1,0 +1,70 @@
+sauceInventory:
+  # Inventory page
+  inventoryContainer: '[data-test="inventory-container"]'
+  inventoryList: '[data-test="inventory-list"]'
+  inventoryItem: '[data-test="inventory-item"]'
+  productName: '[data-test="inventory-item-name"]'
+  productDescription: '[data-test="inventory-item-desc"]'
+  productPrice: '[data-test="inventory-item-price"]'
+  pageTitle: '[data-test="title"]'
+
+  # Sorting
+  sortDropdown: '[data-test="product-sort-container"]'
+
+  # Inventory product image and navigation
+  backpackImage: '[data-test="inventory-item-sauce-labs-backpack-img"]'
+  backpackImageLink: '[data-test="item-4-img-link"]'
+
+  # Product details page
+  productDetails:
+    detailsContainer: '[data-test="inventory-item"]'
+    productImage: '.inventory_details_img'
+    productName: '[data-test="inventory-item-name"]'
+    productDescription: '[data-test="inventory-item-desc"]'
+    productPrice: '[data-test="inventory-item-price"]'
+    addToCartButton: '[data-test="add-to-cart"]'
+
+  # Inventory Add to Cart
+  inventoryAddToCartButton: '[data-test^="add-to-cart-"]'
+
+# Shopping Cart
+sauceCart:
+  cartContainer: '[data-test="cart-list"]'
+  cartItems: '[data-test="inventory-item"]'
+  cartItemName: '[data-test="inventory-item-name"]'
+  cartItemPrice: '[data-test="inventory-item-price"]'
+  cartItemQuantity: '[data-test="item-quantity"]'
+  removeButton: '[data-test^="remove-"]'
+  cartBadge: '[data-test="shopping-cart-badge"]'
+  cartLink: '[data-test="shopping-cart-link"]'
+  continueShoppingButton: '[data-test="continue-shopping"]'
+
+  checkoutButton: '[data-test="checkout"]'
+
+# Checkout
+sauceCheckout:
+  # Checkout information
+  firstName: '[data-test="firstName"]'
+  lastName: '[data-test="lastName"]'
+  postalCode: '[data-test="postalCode"]'
+  continueButton: '[data-test="continue"]'
+  cancelButton: '[data-test="cancel"]'
+  errorMessage: '[data-test="error"]'
+
+  # Checkout overview
+  overviewContainer: '[data-test="checkout-summary-container"]'
+  overviewItems: '[data-test="inventory-item"]'
+  itemName: '[data-test="inventory-item-name"]'
+  itemPrice: '[data-test="inventory-item-price"]'
+  subtotal: '[data-test="subtotal-label"]'
+  tax: '[data-test="tax-label"]'
+  total: '[data-test="total-label"]'
+  finishButton: '[data-test="finish"]'
+
+  # Order confirmation
+  confirmationContainer: '[data-test="checkout-complete-container"]'
+  confirmationTitle: '[data-test="complete-header"]'
+  confirmationMessage: '[data-test="complete-text"]'
+  backHomeButton: '[data-test="back-to-products"]'  
+
+

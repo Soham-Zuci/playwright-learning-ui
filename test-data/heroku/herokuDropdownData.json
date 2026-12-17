@@ -1,0 +1,11 @@
+
+[
+    {
+        "option": "1",
+        "expectedText": "Option 1"
+    },
+    {
+        "option": "2",
+        "expectedText": "Option 2"
+    }
+]

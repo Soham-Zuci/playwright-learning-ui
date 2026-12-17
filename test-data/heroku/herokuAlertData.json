@@ -1,0 +1,24 @@
+
+[
+  {
+    "buttonIndex": 0,
+    "action": "accept",
+    "expectedResult": "You successfully clicked an alert"
+  },
+  {
+    "buttonIndex": 1,
+    "action": "accept",
+    "expectedResult": "You clicked: Ok"
+  },
+  {
+    "buttonIndex": 1,
+    "action": "dismiss",
+    "expectedResult": "You clicked: Cancel"
+  },
+  {
+    "buttonIndex": 2,
+    "action": "prompt",
+    "promptText": "Hello Captain",
+    "expectedResult": "You entered: Hello Captain"
+  }
+]

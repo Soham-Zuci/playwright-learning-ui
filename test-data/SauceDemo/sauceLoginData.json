@@ -1,0 +1,38 @@
+
+[
+    {
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "expectedResult": "success"
+    },
+    {
+        "username": "invalid_user",
+        "password": "wrong_password",
+        "expectedResult": "failure",
+        "expectedMessage": "Username and password do not match"
+    },
+    {
+        "username": "standard_user",
+        "password": "wrong_password",
+        "expectedResult": "failure",
+        "expectedMessage": "Username and password do not match"
+    },
+    {
+        "username": "locked_out_user",
+        "password": "secret_sauce",
+        "expectedResult": "failure",
+        "expectedMessage": "Sorry, this user has been locked out."
+    },
+    {
+        "username": "",
+        "password": "secret_sauce",
+        "expectedResult": "failure",
+        "expectedMessage": "Username is required"
+    },
+    {
+        "username": "standard_user",
+        "password": "",
+        "expectedResult": "failure",
+        "expectedMessage": "Password is required"
+    }
+]
